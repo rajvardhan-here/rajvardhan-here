@@ -86,7 +86,7 @@ I ship real projects with **React**, practice **Data Structures and Algorithms i
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=4C9DB0&height=46&section=header&text=FEATURED%20PROJECTS&fontSize=20&fontColor=FFEBAF&fontAlignY=50" width="100%"/>
 
-<a href="https://rajvardhan-portfolio-one.vercel.app/"><img align="right" src="https://capsule-render.vercel.app/api?type=rounded&color=4C9DB0&height=540&section=header&text=Portfolio&fontSize=90&fontColor=FFEBAF&fontAlignY=50" width="42%"/></a>
+<a href="https://rajvardhann-portfolio-one.vercel.app/"><img align="right" src="https://capsule-render.vercel.app/api?type=rounded&color=4C9DB0&height=540&section=header&text=Portfolio&fontSize=90&fontColor=FFEBAF&fontAlignY=50" width="42%"/></a>
 
 ### Portfolio
 
