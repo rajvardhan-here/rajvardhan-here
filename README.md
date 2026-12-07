@@ -96,7 +96,7 @@ My personal developer portfolio showing my projects, skills and journey. It work
 
 ---
 
-<a href="https://rajvardhan-portfolio-one.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-2E7D91?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/></a>&nbsp;&nbsp;
+<a href="https://rajvardhann-portfolio-one.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-2E7D91?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/></a>&nbsp;&nbsp;
 <a href="https://github.com/rajvardhan-here/rajvardhan-portfolio"><img src="https://img.shields.io/badge/Source_Code-FFEBAF?style=for-the-badge&logo=github&logoColor=1F5B6B"/></a>
 
 <br clear="all"/>
