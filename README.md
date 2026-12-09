@@ -10,7 +10,6 @@
 
 <a href="https://rajvardhan-portfolio-one.vercel.app/"><img height="34" src="https://img.shields.io/badge/Portfolio-2E7D91?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/></a>&nbsp;&nbsp;
 <a href="https://linkedin.com/in/rajvardhann"><img height="34" src="https://img.shields.io/badge/LinkedIn-FFEBAF?style=for-the-badge&logo=linkedin&logoColor=1F5B6B"/></a>&nbsp;&nbsp;
-<a href="https://x.com/X_rajvardhann"><img height="34" src="https://img.shields.io/badge/X-2E7D91?style=for-the-badge&logo=x&logoColor=FFFFFF"/></a>&nbsp;&nbsp;
 <a href="mailto:rajvardhansinghchouhan1@gmail.com"><img height="34" src="https://img.shields.io/badge/Gmail-FFEBAF?style=for-the-badge&logo=gmail&logoColor=1F5B6B"/></a>&nbsp;&nbsp;
 <a href="https://github.com/rajvardhan-here"><img height="34" src="https://img.shields.io/badge/GitHub-2E7D91?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
 
